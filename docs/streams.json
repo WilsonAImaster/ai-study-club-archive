@@ -1,5 +1,22 @@
 [
   {
+    "date": "2026-12-03",
+    "platform": "Discord",
+    "title": "AI幫你剪片又發文？Editkin自動剪輯＋FB／Threads冷啟動",
+    "summary": "Hao0321示範剪輯軟體Editkin：連上AI一句make a video就剪出一支影片；JasonC解釋Social Post的寫法，大雄分享成果；FB和Threads怎麼打破新帳號冷啟動；最後是3D模型和AR。",
+    "tags": [
+      "Editkin",
+      "自動剪輯",
+      "Social Post",
+      "Threads",
+      "FB",
+      "3D",
+      "AR"
+    ],
+    "path": "streams/2026-12-03-ama-editkin/",
+    "community": "freetwai"
+  },
+  {
     "date": "2026-11-11",
     "platform": "Discord",
     "title": "AI寫的貼文為什麼沒流量？Social Post實作＋FB／Threads演算法",

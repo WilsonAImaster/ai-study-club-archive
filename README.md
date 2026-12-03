@@ -12,6 +12,7 @@
 
 | 日期 | 活動 | 頁面 | 影片 |
 |---|---|---|---|
+| 2026-12-03 | AI幫你剪片又發文？Editkin自動剪輯＋Social Post、FB／Threads冷啟動、3D與AR | [精華頁](https://wilsonaimaster.github.io/ai-study-club-archive/streams/2026-12-03-ama-editkin/) | [▶ 線上看](https://wilsonaimaster.github.io/ai-study-club-archive/streams/2026-12-03-ama-editkin/#video)・[下載（1小時25分）](https://github.com/WilsonAImaster/ai-study-club-archive/releases/tag/2026-12-03-ama) |
 | 2026-11-11 | AI寫的貼文為什麼沒流量？Social Post實作＋FB／Threads演算法、Editkin、開源授權、3D與營運工具 | [精華頁](https://wilsonaimaster.github.io/ai-study-club-archive/streams/2026-11-11-ama-social-post/) | [▶ 線上看](https://wilsonaimaster.github.io/ai-study-club-archive/streams/2026-11-11-ama-social-post/#video)・[下載（2小時）](https://github.com/WilsonAImaster/ai-study-club-archive/releases/tag/2026-11-11-ama) |
 | 2026-10-14 | AI額度用完，自動換另一個AI接手？自由工坊平台介紹＋Project Hub分享 | [精華頁](https://wilsonaimaster.github.io/ai-study-club-archive/streams/2026-10-14-ama-project-hub/) | [▶ 線上看](https://wilsonaimaster.github.io/ai-study-club-archive/streams/2026-10-14-ama-project-hub/#video)・[下載（48分）](https://github.com/WilsonAImaster/ai-study-club-archive/releases/tag/2026-10-14-ama) |
 
